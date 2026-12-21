@@ -1,32 +1,34 @@
-# Charging plan: Sun 20 Dec 18:00 → Mon 21 Dec 18:00
+# Charging plan: Mon 21 Dec 18:00 → Tue 22 Dec 18:00
 
-**Estimated cost for the day (home + car): £9.79**, against £13.06 if the car charged as soon as it was plugged in. **Saving: £3.27 (25%).**
+**Estimated cost for the day (home + car): £8.31**, against £11.62 if the car charged as soon as it was plugged in. **Saving: £3.30 (28%).**
 
-Tariff E-1R-AGILE-24-10-01-C · generated 20 Dec 16:16 UK time
+Tariff E-1R-AGILE-24-10-01-C · generated 21 Dec 16:16 UK time
 
 ## Car: 30 kWh needed by 07:30
 
-- Charge **00:00–00:30**, 3.5 kWh (avg 23.4p/kWh)
-- Charge **01:00–02:00**, 5.5 kWh (avg 24.6p/kWh)
-- Charge **03:00–06:00**, 21.0 kWh (avg 23.9p/kWh)
+- Charge **00:00–00:30**, 3.5 kWh (avg 20.9p/kWh)
+- Charge **01:30–05:30**, 26.5 kWh (avg 20.2p/kWh)
 
 ## Home battery
 
-- Charge **05:30–06:00**, 2.5 kWh
-- Power the home (and car) **18:00–22:30**, 2.5 kWh
+- Charge **03:00–04:00**, 3.1 kWh
+- Charge **12:30–13:00**, 1.3 kWh
+- Power the home (and car) **18:00–23:00**, 2.7 kWh
+- Power the home (and car) **07:00–10:00**, 1.2 kWh
 
 ## Flexible appliances (washing machine, dishwasher, tumble dryer)
 
-- Good: **21:00–23:00** (avg 27.7p)
-- Good: **11:00–12:00** (avg 31.2p)
-- Avoid: 18:00–19:00 (avg 45.0p)
+- Good: **22:00–23:00** (avg 24.3p)
+- Good: **10:30–11:30** (avg 23.9p)
+- Good: **12:30–13:30** (avg 23.0p)
+- Avoid: 16:30–17:30 (avg 43.7p)
 
 ## Prices
 
-Cheapest 23.1p at 05:30 · most expensive 45.2p at 18:30 · average 30.7p/kWh
+Cheapest 19.7p at 03:00 · most expensive 43.9p at 16:30 · average 26.9p/kWh
 
 ## Running total
 
-Saved **£139.70** over 40 planned day(s) since 11 Nov 2026, compared with charging on plug-in.
+Saved **£143.00** over 41 planned day(s) since 11 Nov 2026, compared with charging on plug-in.
 
 ![Plan chart](latest.png)
